@@ -4,15 +4,12 @@ public:
         unordered_map<int,int>mp;
         for(int i =0;i<nums.size();i++)
         {
-            int comp = target - nums[i];
-            if(mp.find(comp)!= mp.end())
+            int comp= target - nums[i];
+            if(mp.find(comp)!=mp.end())
             {
                 return {mp[comp],i};
             }
-            else
-            {
-                mp[nums[i]]=i;
-            }
+            mp[nums[i]]= i;
         }
         return {};
     }
